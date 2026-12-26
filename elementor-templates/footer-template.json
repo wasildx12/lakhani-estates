@@ -1,0 +1,32 @@
+{
+  "title": "Lakhani Global Footer",
+  "type": "footer",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "adc14ef",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "00f9dd7",
+          "elType": "widget",
+          "widgetType": "lakhani_footer",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

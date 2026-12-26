@@ -1,0 +1,81 @@
+{
+  "title": "Contact",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "17c3518",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c424ba0",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "GET IN TOUCH",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "3e49552",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Contact & Sales Gallery",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "eb1dd58",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>Request booking floor plans, showroom availability, or a private tour.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "62c6f5c",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b4c84b1",
+          "elType": "widget",
+          "widgetType": "lakhani_inquiry_form",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Lakhani Single Project",
+  "type": "single-post",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "8d26326",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "ee60da7",
+          "elType": "widget",
+          "widgetType": "lakhani_single_project_details",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

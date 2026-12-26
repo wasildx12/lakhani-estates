@@ -1,0 +1,129 @@
+{
+  "title": "About Us",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "d2eeca4",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "200ad3a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "OUR STORY",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "b1dec45",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "About the Developers",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "2a33b20",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>Diamond Builders & Ali Lakhani Builders.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "70277aa",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "8272b68",
+          "elType": "widget",
+          "widgetType": "lakhani_about_story",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "9dcd352",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "4c5ae9c",
+          "elType": "widget",
+          "widgetType": "lakhani_why_choose_us",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "f8ded6d",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "bc7d25d",
+          "elType": "widget",
+          "widgetType": "lakhani_process_timeline",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

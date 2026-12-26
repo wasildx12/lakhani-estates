@@ -1,0 +1,83 @@
+{
+  "title": "Terms & Conditions",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "1217bea",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "75caa61",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "LEGAL",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "d8d36d8",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Terms & Conditions",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "5ed65bc",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>Editable placeholder terms and conditions.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "8d26313",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "e2645f1",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Replace this placeholder terms & conditions copy in Elementor.</p>"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "title": "Projects",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "9cf90cc",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "96fcfb3",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "PORTFOLIO",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "84e4053",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Our Developments",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "5f658fe",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>Explore GM Lakhani Towers and our sample portfolio.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a855761",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "3920398",
+          "elType": "widget",
+          "widgetType": "lakhani_project_portfolio",
+          "settings": {
+            "posts_per_page": 12,
+            "show_filters": "yes"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "c6721e1",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b32241c",
+          "elType": "widget",
+          "widgetType": "lakhani_cta_banner",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

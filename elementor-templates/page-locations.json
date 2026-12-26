@@ -1,0 +1,107 @@
+{
+  "title": "Locations",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "23918ac",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ecd2d32",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "STRATEGIC CORRIDORS",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "bd25f29",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Development Locations",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "f782e2b",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>Explore projects across prime urban corridors (editable placeholders).</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "b8928b2",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "90fabc0",
+          "elType": "widget",
+          "widgetType": "lakhani_project_portfolio",
+          "settings": {
+            "show_filters": "yes"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "f1f1cfe",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "ea01ad3",
+          "elType": "widget",
+          "widgetType": "lakhani_inquiry_form",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

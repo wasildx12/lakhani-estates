@@ -1,0 +1,50 @@
+{
+  "title": "Lakhani Estates Global Kit",
+  "type": "kit",
+  "version": "0.4",
+  "settings": {
+    "system_colors": [
+      {
+        "_id": "primary",
+        "title": "GM Lakhani Royal Ink",
+        "color": "#002060"
+      },
+      {
+        "_id": "secondary",
+        "title": "Graphite Body",
+        "color": "#2B3038"
+      },
+      {
+        "_id": "text",
+        "title": "Body Text",
+        "color": "#2B3038"
+      },
+      {
+        "_id": "accent",
+        "title": "GM Lakhani Maroon",
+        "color": "#600040"
+      }
+    ],
+    "custom_colors": [
+      {
+        "_id": "lk_canvas",
+        "title": "Pure White Canvas",
+        "color": "#FFFFFF"
+      },
+      {
+        "_id": "lk_surface_soft",
+        "title": "Soft Pearl Surface",
+        "color": "#F7F8FB"
+      },
+      {
+        "_id": "lk_surface_alt",
+        "title": "Blush Alabaster Band",
+        "color": "#FAF6F8"
+      }
+    ],
+    "container_width": {
+      "unit": "px",
+      "size": 1280
+    }
+  }
+}

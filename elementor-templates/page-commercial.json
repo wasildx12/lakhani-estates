@@ -1,0 +1,108 @@
+{
+  "title": "Commercial",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "7f4648e",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "fbddaf3",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "COMMERCIAL & RETAIL",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "52ca625",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Commercial Developments",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "0247936",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>12,154 sq. ft. flagship ground-floor showroom and business spaces.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "43704d4",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "561561e",
+          "elType": "widget",
+          "widgetType": "lakhani_project_portfolio",
+          "settings": {
+            "category_filter": "commercial",
+            "show_filters": "no"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "28ab592",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "1af6a1e",
+          "elType": "widget",
+          "widgetType": "lakhani_inquiry_form",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

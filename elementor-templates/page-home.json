@@ -1,0 +1,272 @@
+{
+  "title": "Home",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "5a7edac",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "0d872f5",
+          "elType": "widget",
+          "widgetType": "lakhani_hero_showcase",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "9f82a9b",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "cd6b37d",
+          "elType": "widget",
+          "widgetType": "lakhani_featured_development",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "7c91a66",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "cc9f738",
+          "elType": "widget",
+          "widgetType": "lakhani_floor_plans",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "28791ac",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "a372d7f",
+          "elType": "widget",
+          "widgetType": "lakhani_project_portfolio",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "6d84d47",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "b1f5f98",
+          "elType": "widget",
+          "widgetType": "lakhani_about_story",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "6f45153",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "0342c88",
+          "elType": "widget",
+          "widgetType": "lakhani_why_choose_us",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "e3838da",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "a25709f",
+          "elType": "widget",
+          "widgetType": "lakhani_masonry_gallery",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "20b20d3",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "6d4a82d",
+          "elType": "widget",
+          "widgetType": "lakhani_process_timeline",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "30cd2b4",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "5ab3fe3",
+          "elType": "widget",
+          "widgetType": "lakhani_testimonials",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "4aba376",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "411d408",
+          "elType": "widget",
+          "widgetType": "lakhani_cta_banner",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "2e33b0d",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "aee37de",
+          "elType": "widget",
+          "widgetType": "lakhani_inquiry_form",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

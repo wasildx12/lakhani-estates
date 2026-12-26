@@ -1,0 +1,32 @@
+{
+  "title": "Lakhani Global Header",
+  "type": "header",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "3b8de14",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "2fbb036",
+          "elType": "widget",
+          "widgetType": "lakhani_header_nav",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

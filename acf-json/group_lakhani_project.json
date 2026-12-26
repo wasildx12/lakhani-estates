@@ -1,0 +1,58 @@
+{
+  "key": "group_lakhani_project_details",
+  "title": "GM Lakhani Project Fields (Optional ACF Sync)",
+  "fields": [
+    {
+      "key": "field_lk_subtitle",
+      "label": "Project Subtitle",
+      "name": "_lk_subtitle",
+      "type": "text"
+    },
+    {
+      "key": "field_lk_builder",
+      "label": "Developers / Builders",
+      "name": "_lk_builder",
+      "type": "text"
+    },
+    {
+      "key": "field_lk_location_label",
+      "label": "Location Label",
+      "name": "_lk_location_label",
+      "type": "text"
+    },
+    {
+      "key": "field_lk_floors_label",
+      "label": "Structure / Levels",
+      "name": "_lk_floors_label",
+      "type": "text"
+    },
+    {
+      "key": "field_lk_area_range",
+      "label": "Residential Area Range",
+      "name": "_lk_area_range",
+      "type": "text"
+    },
+    {
+      "key": "field_lk_commercial_info",
+      "label": "Commercial Component",
+      "name": "_lk_commercial_info",
+      "type": "text"
+    },
+    {
+      "key": "field_lk_map_embed",
+      "label": "Location Map Embed URL",
+      "name": "_lk_map_embed",
+      "type": "url"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "lakhani_project"
+      }
+    ]
+  ],
+  "active": true
+}

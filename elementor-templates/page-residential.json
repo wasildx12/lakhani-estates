@@ -1,0 +1,132 @@
+{
+  "title": "Residential",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "f713383",
+      "elType": "container",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F7F8FB",
+        "padding": {
+          "top": "164",
+          "right": "32",
+          "bottom": "64",
+          "left": "32",
+          "unit": "px",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "b358013",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "RESIDENTIAL LIVING",
+            "header_size": "span",
+            "title_color": "#600040"
+          },
+          "elements": []
+        },
+        {
+          "id": "cabbad1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Residential Developments",
+            "header_size": "h1",
+            "title_color": "#002060"
+          },
+          "elements": []
+        },
+        {
+          "id": "b043476",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p style='color:#5C6470;'>2, 3 & 4 bedroom residences and luxury duplex penthouses.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "9af9460",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "eafaf66",
+          "elType": "widget",
+          "widgetType": "lakhani_project_portfolio",
+          "settings": {
+            "category_filter": "residential",
+            "show_filters": "no"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a4850cb",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "6c79d34",
+          "elType": "widget",
+          "widgetType": "lakhani_floor_plans",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "90cd367",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "unit": "px",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "a7cd8c3",
+          "elType": "widget",
+          "widgetType": "lakhani_inquiry_form",
+          "settings": {},
+          "elements": []
+        }
+      ]
+    }
+  ]
+}
